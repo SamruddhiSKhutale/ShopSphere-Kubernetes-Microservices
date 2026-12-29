@@ -18,7 +18,7 @@ data:
 
   MAIL_SERVER: "smtp.gmail.com"
   MAIL_PORT: "587"
-  MAIL_USERNAME: "khutalesamruddhi@gmail.com" 
-  MAIL_PASSWORD: "myak lkvr bwdr wkfs"
+  # MAIL_USERNAME and MAIL_PASSWORD come from the "backend-mail" Secret (not stored in git):
+  # kubectl create secret generic backend-mail -n microservices --from-literal=MAIL_USERNAME=you@gmail.com --from-literal=MAIL_PASSWORD=<app-password>
   MAIL_USE_TLS: "true"
   MAIL_USE_SSL: "false"
